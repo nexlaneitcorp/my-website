@@ -132,6 +132,28 @@ a {
   max-width: 640px;
 }
 
+/* Product */
+.product {
+  padding: 72px 0;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--color-accent);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.product p {
+  color: var(--color-text-muted);
+  max-width: 640px;
+  margin: 0 auto 24px;
+}
+
 /* Features */
 .features {
   padding: 72px 0;

@@ -5,10 +5,15 @@ export const site = {
   heroSubtitle:
     "Managed IT support, cloud infrastructure, and cybersecurity for growing businesses — reliable, responsive, and easy to work with.",
   ctaText: "Get in touch",
-  ctaEmail: "contact@nexlaneitcorp.com",
+  ctaEmail: "nexlaneitcorp@gmail.com",
   about: {
     heading: "About us",
-    body: "Nexlane IT Corp helps businesses run smoothly with dependable IT support and modern infrastructure. Replace this paragraph with a couple of sentences about your story, your mission, or what makes you different.",
+    body: "Nexlane IT Corp helps businesses run smoothly with dependable IT support and modern infrastructure. We're also building aviation safety software, applying the same rigor to a domain where reliability matters most.",
+  },
+  product: {
+    heading: "Aviation safety software",
+    body: "We're developing software focused on aviation safety — helping teams catch risks earlier and operate with greater confidence. Replace this with real details on what the product does and who it's for once you're ready to share more.",
+    ctaText: "Ask about early access",
   },
   features: [
     {

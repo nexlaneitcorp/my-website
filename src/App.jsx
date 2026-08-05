@@ -8,6 +8,7 @@ function Header() {
         <span className="logo">{site.name}</span>
         <nav className="nav">
           <a href="#about">About</a>
+          <a href="#product">Product</a>
           <a href="#features">Services</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -36,6 +37,21 @@ function About() {
       <div className="container">
         <h2>{site.about.heading}</h2>
         <p>{site.about.body}</p>
+      </div>
+    </section>
+  );
+}
+
+function Product() {
+  return (
+    <section id="product" className="product">
+      <div className="container">
+        <span className="eyebrow">Our product</span>
+        <h2>{site.product.heading}</h2>
+        <p>{site.product.body}</p>
+        <a className="button" href={`mailto:${site.ctaEmail}`}>
+          {site.product.ctaText}
+        </a>
       </div>
     </section>
   );
@@ -90,6 +106,7 @@ function App() {
       <Header />
       <Hero />
       <About />
+      <Product />
       <Features />
       <Contact />
       <Footer />
