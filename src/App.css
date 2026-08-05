@@ -7,6 +7,12 @@
   --color-accent-dark: #1e4fb8;
   --color-border: #e5e7eb;
   --max-width: 1080px;
+
+  /* Brand navy — used deliberately for header/footer, independent of
+     light/dark mode, so the brand reads consistently either way. */
+  --color-navy: #0b1d3a;
+  --color-navy-text: #eef1f8;
+  --color-navy-text-muted: #a9b4c9;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -47,10 +53,9 @@ a {
 
 /* Header */
 .header {
-  border-bottom: 1px solid var(--color-border);
   position: sticky;
   top: 0;
-  background: var(--color-bg);
+  background: var(--color-navy);
   z-index: 10;
 }
 
@@ -65,6 +70,7 @@ a {
 .logo {
   font-weight: 700;
   font-size: 1.1rem;
+  color: var(--color-navy-text);
 }
 
 .nav {
@@ -73,12 +79,12 @@ a {
 }
 
 .nav a {
-  color: var(--color-text);
+  color: var(--color-navy-text-muted);
   font-weight: 500;
 }
 
 .nav a:hover {
-  color: var(--color-accent);
+  color: var(--color-navy-text);
 }
 
 /* Hero */
@@ -250,6 +256,7 @@ a {
 .footer {
   padding: 32px 0;
   text-align: center;
-  color: var(--color-text-muted);
+  background: var(--color-navy);
+  color: var(--color-navy-text-muted);
   font-size: 0.9rem;
 }
