@@ -260,3 +260,61 @@ a {
   color: var(--color-navy-text-muted);
   font-size: 0.9rem;
 }
+
+/* Responsive */
+@media (max-width: 640px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  /* Stack logo + nav instead of squeezing 4 links into one row,
+     which was overflowing narrow screens. Also drop sticky
+     positioning here since a two-row header would otherwise
+     permanently eat vertical space while scrolling. */
+  .header {
+    position: static;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 18px;
+  }
+
+  .hero {
+    padding: 48px 0 40px;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .about,
+  .product,
+  .features,
+  .contact {
+    padding: 48px 0;
+  }
+
+  .about h2,
+  .features h2,
+  .contact h2,
+  .how-it-works-heading {
+    font-size: 1.6rem;
+  }
+
+  .feature-card {
+    padding: 20px;
+  }
+
+  .product-feature-grid {
+    margin-bottom: 40px;
+  }
+}
