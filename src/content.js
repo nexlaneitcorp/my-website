@@ -1,32 +1,35 @@
 // Edit this file to personalize your site — every piece of text on the page comes from here.
 export const site = {
-  name: "Acme Co",
-  tagline: "Great work, done right.",
+  name: "Nexlane IT Corp",
+  tagline: "IT solutions that keep your business running.",
   heroSubtitle:
-    "We help small businesses look and work better online. Fast, friendly, no jargon.",
+    "Managed IT support, cloud infrastructure, and cybersecurity for growing businesses — reliable, responsive, and easy to work with.",
   ctaText: "Get in touch",
-  ctaEmail: "hello@example.com",
+  ctaEmail: "contact@nexlaneitcorp.com",
   about: {
     heading: "About us",
-    body: "We're a small team that cares about doing good work for our clients. Replace this paragraph with a couple of sentences about your story, your mission, or what makes you different.",
+    body: "Nexlane IT Corp helps businesses run smoothly with dependable IT support and modern infrastructure. Replace this paragraph with a couple of sentences about your story, your mission, or what makes you different.",
   },
   features: [
     {
-      title: "Fast & reliable",
-      description: "We deliver on time, every time, without cutting corners.",
+      title: "Managed IT support",
+      description:
+        "Proactive monitoring and fast response so small issues never become big ones.",
     },
     {
-      title: "Friendly support",
-      description: "Real people who answer real questions — no runaround.",
+      title: "Cloud & infrastructure",
+      description:
+        "Setup, migration, and maintenance for the systems your business runs on.",
     },
     {
-      title: "Fair pricing",
-      description: "Clear quotes up front. No surprise fees, ever.",
+      title: "Cybersecurity",
+      description:
+        "Practical protection for your data, devices, and network — no scare tactics.",
     },
   ],
   contact: {
-    heading: "Let's work together",
-    body: "Have a project in mind? Reach out and we'll get back to you within a day.",
+    heading: "Let's talk IT",
+    body: "Have a project or an IT headache? Reach out and we'll get back to you within a day.",
   },
   footer: {
     year: new Date().getFullYear(),
