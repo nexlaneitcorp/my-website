@@ -43,15 +43,41 @@ function About() {
 }
 
 function Product() {
+  const { product } = site;
   return (
     <section id="product" className="product">
       <div className="container">
-        <span className="eyebrow">Our product</span>
-        <h2>{site.product.heading}</h2>
-        <p>{site.product.body}</p>
-        <a className="button" href={`mailto:${site.ctaEmail}`}>
-          {site.product.ctaText}
-        </a>
+        <div className="product-intro">
+          <span className="eyebrow">{product.eyebrow}</span>
+          <h2>{product.name}</h2>
+          <p className="product-tagline">{product.tagline}</p>
+          <p>{product.body}</p>
+          <a className="button" href={`mailto:${site.ctaEmail}`}>
+            {product.ctaText}
+          </a>
+        </div>
+
+        <div className="product-feature-grid">
+          {product.features.map((feature) => (
+            <div className="feature-card" key={feature.title}>
+              <h3>{feature.title}</h3>
+              <p>{feature.description}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="how-it-works">
+          <h3 className="how-it-works-heading">How it works</h3>
+          <div className="steps">
+            {product.howItWorks.map((item) => (
+              <div className="step" key={item.step}>
+                <span className="step-number">{item.step}</span>
+                <h4>{item.title}</h4>
+                <p>{item.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
